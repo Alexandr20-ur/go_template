@@ -1,4 +1,4 @@
-module ecommerce
+module go_template
 
 go 1.26.1
 
