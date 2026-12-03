@@ -1,0 +1,11 @@
+package main
+
+import (
+	"ecommerce/internal/app"
+)
+
+func main() {
+	if err := app.Run(); err != nil {
+		panic(err)
+	}
+}
