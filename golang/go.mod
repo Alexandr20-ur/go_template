@@ -1,4 +1,4 @@
-module go_template
+module github.com/Alexandr20-ur/go_template
 
 go 1.26.1
 
